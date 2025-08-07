@@ -1,0 +1,79 @@
+.bookus-wrapper {
+  max-width: 600px;
+  margin: 60px auto 40px;
+  padding: 30px;
+  background: var(--section-bg, #f9f9ff);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.bookus-wrapper h1 {
+  text-align: center;
+  color: var(--primary-dark, #003366);
+  margin-bottom: 20px;
+}
+
+.booking-form label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: 600;
+  color: var(--primary-dark, #003366);
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  background: #fff;
+  color: #222;
+}
+
+.services-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.services-options label {
+  background: #e0f0ff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button[type="submit"] {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #005f99;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: #004a7a;
+}
+
+.confirmation {
+  margin-top: 20px;
+  padding: 12px;
+  background: #d8ffd8;
+  border: 1px solid #88cc88;
+  border-radius: 6px;
+  text-align: center;
+  color: #046504;
+}
+
+.confirmation.hidden {
+  display: none;
+}

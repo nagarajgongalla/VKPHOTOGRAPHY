@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VK Photography</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="wedding.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body class="light-theme">
+
+  <!-- HEADER INCLUDE -->
+  <div id="header-placeholder"></div>
+
+  <!-- PAGE CONTENT -->
+    <main class="wedding-wrapper">
+    <h1>Wedding Photography</h1>
+
+    <!-- Sub-navigation -->
+    <nav class="wedding-subnav">
+      <a href="#prewedding" data-target="prewedding">Pre Wedding</a>
+     <a href="#engagement" data-target="engagement">Engagement</a>
+      <a href="#haldhi" data-target="haldhi">Haldhi</a>
+      <a href="#sangeeth" data-target="sangeeth">Sangeeth</a>
+      <a href="#rituals" data-target="rituals">Rituals</a>
+      <a href="#weddingday" data-target="weddingday">Wedding Day</a>
+      <a href="#reception" data-target="reception">Reception</a>
+    </nav>
+
+    <!-- Sections -->
+    <section id="prewedding" class="event-section">
+      <h2>Pre Wedding</h2>
+      <p>Romantic portraits before the big day.</p>
+      <div class="gallery-grid" id="gallery-prewedding"></div>
+    </section>
+
+    <section id="haldhi" class="event-section">
+      <h2>Haldhi</h2>
+      <p>Joyful haldhi ceremony with colors & laughter.</p>
+      <div class="gallery-grid" id="gallery-haldhi"></div>
+    </section>
+
+    <section id="sangeeth" class="event-section">
+      <h2>Sangeeth</h2>
+      <p>Dance, music, and celebration moments.</p>
+      <div class="gallery-grid" id="gallery-sangeeth"></div>
+    </section>
+
+    <section id="weddingday" class="event-section">
+      <h2>Wedding Day</h2>
+      <p>The sacred and emotional moments of your wedding day.</p>
+      <div class="gallery-grid" id="gallery-weddingday"></div>
+    </section>
+
+    <section id="reception" class="event-section">
+      <h2>Reception</h2>
+      <p>Celebrate the union with friends and family.</p>
+      <div class="gallery-grid" id="gallery-reception"></div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox hidden">
+  <span class="lightbox-close" id="lightboxClose">&times;</span>
+  <span class="lightbox-nav left" id="prevBtn">&#10094;</span>
+  <span class="lightbox-nav right" id="nextBtn">&#10095;</span>
+  <div class="lightbox-content" id="lightboxContent"></div>
+  <p id="lightboxCaption" class="lightbox-caption"></p>
+</div>
+
+
+
+  <!-- FOOTER INCLUDE -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script>
+    // Inject header and footer
+    fetch('header.html').then(res => res.text()).then(data => {
+      document.getElementById('header-placeholder').innerHTML = data;
+      loadInteractiveScripts(); // Reload menu toggle and theme toggle
+    });
+
+    fetch('footer.html').then(res => res.text()).then(data => {
+      document.getElementById('footer-placeholder').innerHTML = data;
+    });
+  </script>
+  <script src="gallary.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+/* ========== Quotation Page Content ========== */
+main {
+  padding: 20px 20px 50px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  text-shadow: 0 6px 8px rgba(25, 24, 24, 0.899);
+  font-size: 40px;
+}
+
+.quotation-flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.quotation-column {
+  flex: 1 1 48%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.quotation-box {
+  background: #f9fbff;
+  padding: 20px 10px;
+  border-radius: 40px;
+  box-shadow: 0 15px 20px rgba(25, 24, 24, 0.899);
+  min-width: 300px;
+  max-width: 600px;
+  flex: 1 1 calc(40% - 20px);
+}
+
+.quotation-box:hover {
+  zoom: 102%;
+}
+
+h2 {
+  color: #003366;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.event-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.event-item {
+  width: calc(50% - 10px);
+  margin-bottom: 20px;
+}
+
+.event-list label {
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-left: 5px solid #003366;
+  padding: 10px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+  flex: 1 1 calc(45% - 10px);
+}
+
+.event-list input[type="checkbox"] {
+  accent-color: #003366;
+  transform: scale(1.2);
+}
+
+.event-list label:hover {
+  background-color: #e6f0ff;
+  box-shadow: 0 3px 8px rgba(0, 51, 102, 0.1);
+}
+
+.options {
+  display: none;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.options.visible {
+  display: flex;
+}
+
+.options label {
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-left: 5px solid #0077cc;
+  padding: 10px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 calc(45% - 10px);
+}
+
+.options input[type="checkbox"] {
+  accent-color: #0077cc;
+  transform: scale(1.2);
+}
+
+.options label:hover {
+  background-color: #e8f4ff;
+  box-shadow: 0 3px 8px rgba(0, 119, 204, 0.1);
+}
+
+.btn {
+  margin-top: 20px;
+  background: #003366;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .quotation-flex-container {
+    flex-direction: column;
+  }
+
+  .quotation-column {
+    flex: 1 1 100%;
+  }
+}

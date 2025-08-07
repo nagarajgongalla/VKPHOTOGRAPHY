@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VK Photography</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="bookus.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("R7QafEKQhjAcvzuzC"); // Replace with your EmailJS User ID
+  })();
+</script>
+
+</head>
+<body class="light-theme">
+
+  <!-- HEADER INCLUDE -->
+  <div id="header-placeholder"></div>
+
+  <!-- PAGE CONTENT -->
+  <main class="bookus-wrapper">
+  <h1> Book Our Services</h1>
+
+<form id="bookingForm" class="booking-form two-column-form">
+    <label>Name*</label>
+    <input type="text" name="name" required />
+
+    <label>Email*</label>
+    <input type="email" name="email" required />
+
+    <label>Phone Number*</label>
+    <input type="tel" name="phone" required />
+
+    <label>Event Type*</label>
+    <select name="eventType" required>
+      <option value="">Select</option>
+      <option>Wedding</option>
+      <option>Baby</option>
+      <option>Corporate</option>
+      <option>Outdoor</option>
+    </select>
+
+    <label>Event Services</label>
+    <div class="services-options">
+      <label><input type="checkbox" name="services" value="Candid"> Candid</label>
+      <label><input type="checkbox" name="services" value="Cinematic"> Cinematic</label>
+      <label><input type="checkbox" name="services" value="Photography"> Photography</label>
+      <label><input type="checkbox" name="services" value="Videography"> Videography</label>
+      <label><input type="checkbox" name="services" value="Drone"> Drone</label>
+      <label><input type="checkbox" name="services" value="Screen"> Screen</label>
+    </div>
+
+    <label>Event Date</label>
+    <input type="date" name="eventDate" />
+
+    <label>Location / Venue</label>
+    <input type="text" name="location" />
+
+    <label>Message / Requirements</label>
+    <textarea name="message" rows="4"></textarea>
+
+    <button type="submit">Submit</button>
+
+    <p id="confirmation" class="confirmation hidden">
+      Thank you! Your booking request has been received.
+    </p>
+  </form>
+</main>
+
+
+  <!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox hidden">
+  <span class="lightbox-close" id="lightboxClose">&times;</span>
+  <span class="lightbox-nav left" id="prevBtn">&#10094;</span>
+  <span class="lightbox-nav right" id="nextBtn">&#10095;</span>
+  <div class="lightbox-content" id="lightboxContent"></div>
+  <p id="lightboxCaption" class="lightbox-caption"></p>
+</div>
+
+
+
+  <!-- FOOTER INCLUDE -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script>
+    // Inject header and footer
+    fetch('header.html').then(res => res.text()).then(data => {
+      document.getElementById('header-placeholder').innerHTML = data;
+      loadInteractiveScripts(); // Reload menu toggle and theme toggle
+    });
+
+    fetch('footer.html').then(res => res.text()).then(data => {
+      document.getElementById('footer-placeholder').innerHTML = data;
+    });
+  </script>
+  <script src="bookus.js"></script>
+
+</body>
+</html>

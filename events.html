@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VK Photography</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="events.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body class="light-theme">
+
+  <!-- HEADER INCLUDE -->
+  <div id="header-placeholder"></div>
+
+  <!-- PAGE CONTENT -->
+  <main class="events-wrapper">
+
+    <!-- Top Tabs -->
+    <nav class="main-tabs">
+      <button data-tab="wedding" class="tab-btn active">Wedding</button>
+      <button data-tab="corporate" class="tab-btn">Corporate</button>
+      <button data-tab="baby" class="tab-btn">Baby</button>
+    </nav>
+
+    <!-- ========== WEDDING SECTION ========== -->
+    <section id="tab-wedding" class="tab-section active">
+      <h1>Wedding Photography</h1>
+      <nav class="sub-nav">
+        <a href="#wedding-prewedding" data-target="wedding-prewedding">Pre Wedding</a>
+        <a href="#wedding-engagement" data-target="wedding-engagement">Engagement</a>
+        <a href="#wedding-haldhi" data-target="wedding-haldhi">Haldhi</a>
+        <a href="#wedding-sangeeth" data-target="wedding-sangeeth">Sangeeth</a>
+        <a href="#wedding-rituals" data-target="wedding-rituals">Rituals</a>
+        <a href="#wedding-wedding" data-target="wedding-wedding">Wedding</a>
+        <a href="#wedding-reception" data-target="wedding-reception">Reception</a>
+      </nav>
+
+      <div class="sub-sections">
+        <!-- Each section: Banner + Description + Gallery -->
+        <!-- Example: Pre Wedding -->
+        <section id="wedding-prewedding" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/wedding/prewedding/banner.jpg" alt="Pre Wedding Banner">
+            <h2 class="event-heading">Pre Wedding</h2>
+          </div>
+          <p class="event-description">Cherish the love before the vows with elegant and romantic pre-wedding portraits.
+Our lenses capture your chemistry, laughter, and every candid connection.</p>
+          <div class="gallery-grid" id="gallery-wedding-prewedding"></div>
+        </section>
+
+        <section id="wedding-engagement" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/wedding/engagement/banner.jpg" alt="Engagement Banner">
+            <h2 class="event-heading">Engagement</h2>
+          </div>
+          <p class="event-description">Celebrate your official promise of forever with charming engagement photography.
+From exchanged rings to shared glances — we frame your moment of commitment.
+
+.</p>
+          <div class="gallery-grid" id="gallery-wedding-engagement"></div>
+        </section>
+
+        <section id="wedding-haldhi" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/wedding/haldhi/banner.jpg" alt="Haldhi Banner">
+            <h2 class="event-heading">Haldhi</h2>
+          </div>
+          <p class="event-description">Bright yellow, joyful splashes, and family smiles — the haldhi ceremony is a vibrant tradition.
+We freeze every playful moment before the big day begins.</p>
+          <div class="gallery-grid" id="gallery-wedding-haldhi"></div>
+        </section>
+
+        <section id="wedding-sangeeth" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/wedding/sangeeth/banner.jpg" alt="Sangeeth Banner">
+            <h2 class="event-heading">Sangeeth</h2>
+          </div>
+          <p class="event-description">Lights, music, dance, and celebration — the sangeeth night is pure energy.
+We capture choreographed moves, emotional performances, and all the fun.
+
+</p>
+          <div class="gallery-grid" id="gallery-wedding-sangeeth"></div>
+        </section>
+
+        <section id="wedding-rituals" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/wedding/rituals/banner.jpg" alt="Rituals Banner">
+            <h2 class="event-heading">Rituals</h2>
+          </div>
+          <p class="event-description">Sacred customs, ancient blessings, and spiritual elegance — rituals are the soul of the wedding.
+Our lenses respect every tradition and document them gracefully.</p>
+          <div class="gallery-grid" id="gallery-wedding-rituals"></div>
+        </section>
+
+        <section id="wedding-wedding" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/wedding/wedding/banner.jpg" alt="Wedding Banner">
+            <h2 class="event-heading">Wedding</h2>
+          </div>
+          <p class="event-description">The most awaited day, full of emotions and rituals — your wedding is our masterpiece.
+From the mandap to the mangalsutra, every heartbeat is immortalized.
+
+</p>
+          <div class="gallery-grid" id="gallery-wedding-wedding"></div>
+        </section>
+
+        <section id="wedding-reception" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/wedding/reception/banner.jpg" alt="Reception Banner">
+            <h2 class="event-heading">Reception</h2>
+          </div>
+          <p class="event-description">n elegant close to your wedding story with style and celebration.
+Capture speeches, dances, group hugs, and grand finale smiles.</p>
+          <div class="gallery-grid" id="gallery-wedding-reception"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ========== CORPORATE SECTION ========== -->
+    <section id="tab-corporate" class="tab-section">
+      <h1>Corporate Photography</h1>
+      <div class="event-banner">
+        <img src="gallery/corporate/banner.jpg" alt="Corporate Banner">
+        <h2 class="event-heading">Corporate Event</h2>
+      </div>
+      <p class="event-description">From keynote speeches to candid hallway moments — we cover your event professionally.
+Documenting corporate culture, networking, and brand impressions with clarity.
+
+</p>
+      <div class="gallery-grid" id="gallery-corporate"></div>
+    </section>
+
+    <!-- ========== BABY SECTION ========== -->
+    <section id="tab-baby" class="tab-section">
+      <h1>Baby Photography</h1>
+      <nav class="sub-nav">
+        <a href="#baby-babyshower" data-target="baby-babyshower">Baby Shower</a>
+        <a href="#baby-birthday" data-target="baby-birthday">Birthday</a>
+        <a href="#baby-babyshoot" data-target="baby-babyshoot">Baby Shoot</a>
+      </nav>
+
+      <div class="sub-sections">
+        <section id="baby-babyshower" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/baby/babyshower/banner.jpg" alt="Baby Shower Banner">
+            <h2 class="event-heading">Baby Shower</h2>
+          </div>
+          <p class="event-description">Welcoming joy, love, and tiny kicks — baby showers are filled with warmth and blessings.
+We capture the glowing mom-to-be, the laughter, and heartfelt surprises.
+
+</p>
+          <div class="gallery-grid" id="gallery-baby-babyshower"></div>
+        </section>
+
+        <section id="baby-birthday" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/baby/birthday/banner.jpg" alt="Birthday Banner">
+            <h2 class="event-heading">Birthday</h2>
+          </div>
+          <p class="event-description">Balloons, cake, tiny hands, and big smiles — birthdays are pure magic.
+We freeze every milestone, from the first clap to candle blowouts.</p>
+          <div class="gallery-grid" id="gallery-baby-birthday"></div>
+        </section>
+
+        <section id="baby-babyshoot" class="event-section">
+          <div class="event-banner">
+            <img src="gallery/baby/babyshoot/banner.jpg" alt="Baby Shoot Banner">
+            <h2 class="event-heading">Baby Shoot</h2>
+          </div>
+          <p class="event-description">Cozy, cute, and absolutely charming — baby shoots are timeless memories.
+Every giggle, yawn, and curious look becomes a photo you’ll cherish forever.
+
+</p>
+          <div class="gallery-grid" id="gallery-baby-babyshoot"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden">
+    <span class="lightbox-close" id="lightboxClose">&times;</span>
+    <span class="lightbox-nav left" id="prevBtn">&#10094;</span>
+    <span class="lightbox-nav right" id="nextBtn">&#10095;</span>
+    <div class="lightbox-content" id="lightboxContent"></div>
+    <p id="lightboxCaption" class="lightbox-caption"></p>
+  </div>
+
+
+  <!-- FOOTER INCLUDE -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script>
+    // Inject header and footer
+    fetch('header.html').then(res => res.text()).then(data => {
+      document.getElementById('header-placeholder').innerHTML = data;
+      loadInteractiveScripts(); // Reload menu toggle and theme toggle
+    });
+
+    fetch('footer.html').then(res => res.text()).then(data => {
+      document.getElementById('footer-placeholder').innerHTML = data;
+    });
+  </script>
+  <script src="events.js"></script>
+
+</body>
+</html>

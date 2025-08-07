@@ -1,0 +1,394 @@
+/* Sections */
+.home {
+  padding: 100px 20px 40px;
+  text-align: center;
+  background-color: #d0eaff;
+}
+
+.home h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.footer {
+  background-color: #003d66;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+.split-screen {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.second-section {
+  margin-top: 60px;
+}
+
+.portrait-image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+  object-fit: cover;
+}
+
+
+.left-side,
+.right-side {
+  flex: 1;
+  min-width: 300px;
+}
+
+.intro-video {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.right-side h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #003d66;
+}
+
+.right-side p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #222;
+}
+
+.stats-section {
+  background-color: #d0eaff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.stat-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 30px 40px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  min-width: 200px;
+  transition: transform 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: scale(1.05);
+}
+
+.stat-box .number {
+  font-size: 48px;
+  font-weight: bold;
+  color: #005f99;
+  margin-bottom: 10px;
+}
+
+.stat-box p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #222;
+}
+.testimonial-section {
+  background-color: #f5fbff;
+  padding: 60px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.testimonial-heading {
+  font-size: 32px;
+  color: #003d66;
+  margin-bottom: 30px;
+}
+
+.carousel-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+}
+
+.testimonial-card {
+  min-width: 33.33%;
+  box-sizing: border-box;
+  padding: 20px;
+  margin: 10px;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  background-color: #007bbd;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+}
+
+.testimonial-card h3 {
+  font-size: 18px;
+  color: #005f99;
+  margin: 10px 0;
+}
+
+.testimonial-card p {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    min-width: 100%;
+  }
+}
+
+.gallery-section {
+  background-color: #e0f0ff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.gallery-heading {
+  font-size: 32px;
+  color: #003d66;
+  margin-bottom: 30px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+.view-more-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 24px;
+  background-color: #005f99;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.view-more-btn:hover {
+  background-color: #004b7a;
+}
+
+.faq-section {
+  padding: 60px 20px;
+  background-color: #e6f2ff; /* light blue background */
+  text-align: center;
+}
+
+.faq-heading {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #003d66;
+  font-family: 'Georgia', serif;
+}
+
+.faq-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.faq-item {
+  margin-bottom: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #b3d9ff;
+}
+
+.faq-question {
+  width: 100%;
+  background-color: #192c3bf3;
+  color: white;
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  position: relative;
+}
+
+.faq-question::after {
+  content: "▾";
+  position: absolute;
+  right: 20px;
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-question::after {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  background-color: #ffffff;
+  padding: 16px 20px;
+  font-size: 16px;
+  color: #333;
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+.best-of-section {
+  background-color: #e6f2ff; /* light blue background */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.best-heading {
+  font-size: 32px;
+  font-family: 'Georgia', serif;
+  color: #003d66;
+  margin-bottom: 20px;
+}
+
+.best-content {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #444;
+  text-align: justify;
+}
+
+.best-content p {
+  margin-bottom: 18px;
+}
+
+/* Animations */
+@keyframes slideIn {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.traditional-weddings {
+  padding: 60px 20px;
+  background-color: #e6f2ff;
+  text-align: center;
+}
+
+.traditional-weddings h2 {
+  font-size: 2.8rem;
+  color: #003366;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.wedding-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wedding-card {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.wedding-card:hover {
+  transform: scale(1.03);
+}
+
+.wedding-card .overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 51, 102, 0.65);
+  color: #fff;
+  text-align: center;
+  padding: 14px 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  backdrop-filter: blur(2px);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+/* Responsive Layout */
+@media (max-width: 1024px) {
+  .wedding-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .wedding-grid {
+    grid-template-columns: 1fr;
+  }
+}
